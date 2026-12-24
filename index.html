@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://discord.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0d1b24">
+<title>Bluebird SCS | terminal fabularny RP</title>
+<link rel="icon" href="ikona.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="terminal">
+  <i class="spust lewy"></i><i class="spust prawy"></i>
+  <div class="marka" aria-hidden="true"><span>BLUEBIRD</span><i class="dioda"></i></div>
+  <div class="ekran">
+    <div class="pasek"><time id="zegar"></time><span class="rp">SERWER RP</span><span id="siec"></span></div>
+    <header id="naglowek"></header>
+    <main id="widok" tabindex="-1"></main>
+    <nav id="menu" aria-label="Menu główne"></nav>
+  </div>
+</div>
+<div id="komunikat" role="status" aria-live="polite"></div>
+<noscript>Terminal wymaga włączonej obsługi JavaScript.</noscript>
+<script src="qrcode.js"></script>
+<script src="app.js" type="module"></script>
+</body>
+</html>
