@@ -1,5 +1,5 @@
 {
- "stan": "2026-12-24T12:50:02.448Z",
+ "stan": "2026-12-24T13:16:05.528Z",
  "legitymacje": {
   "1157856": {
    "status": "wazna",
@@ -11,6 +11,13 @@
   "4214989": {
    "status": "uniewazniona",
    "od": "24.12.2026"
+  },
+  "7012038": {
+   "status": "wazna",
+   "imie": "Patryk Stonoga",
+   "stopien": "Aplikant",
+   "wydzial": "Urząd Celno-Skarbowy",
+   "wazna": "24.12.2027"
   }
  }
 }
