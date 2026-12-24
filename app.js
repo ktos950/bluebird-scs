@@ -48,7 +48,7 @@ const minimalne = (d = new Date()) => MIN[d.getFullYear()] ?? MIN[Math.max(...Ob
 
 // ── Widoki ──
 const W = {};
-W.logowanie = () => ({ html: `<form class="start" id="f"><img src="ikona.png" alt=""><div><h1>Bluebird SCS</h1><p class="cichy">Mobilny terminal służbowy</p></div>
+W.logowanie = () => ({ html: `<form class="start" id="f"><img src="ikona.png?v=2" alt=""><div><h1>Bluebird SCS</h1><p class="cichy">Mobilny terminal służbowy</p></div>
   <label>Numer legitymacji<input name="nr" inputmode="numeric" autocomplete="off" maxlength="7" pattern="\\d{7}" required placeholder="7 cyfr"></label>
   <label>Kod dostępu<input name="kod" autocomplete="off" autocapitalize="characters" maxlength="14" required placeholder="XXXX-XXXX-XXXX"></label>
   <p class="blad" role="alert"></p><button class="btn glowny">Zaloguj</button><a class="btn cienki" href="#/weryfikacja">Sprawdź legitymację bez logowania</a>
@@ -96,7 +96,7 @@ W.art = async (akt, n) => {
 };
 
 W.legitymacja = () => { const j = stan.ja, link = `${location.href.split('#')[0]}#/weryfikacja/${j.nr}`; const q = qrcode(0, 'M'); q.addData(link); q.make();
-  return { tytul: 'Moja legitymacja', html: `<div class="stos duzy"><section class="leg"><div class="naglowek"><img src="ikona.png" alt=""><div><h2>Służba Celno-Skarbowa</h2><small>Legitymacja służbowa, serwer fabularny RP</small></div></div><div class="gora">${j.foto ? `<img class="foto" src="${esc(j.foto)}" alt="Zdjęcie postaci">` : ''}<div><h2>${esc(j.imie)}</h2><p>${esc(j.stopien)}</p><small>${esc(j.wydzial)}</small></div></div><dl><dt>Numer</dt><dd>${esc(j.nr)}</dd><dt>Nick Roblox</dt><dd>${esc(j.nick)}</dd><dt>Ważna do</dt><dd>${esc(j.wazna)}</dd><dt>Wydał(a)</dt><dd>${esc(j.wydal)}</dd></dl><p class="zywy" data-zegar></p></section><div class="qr">${q.createSvgTag({ cellSize: 4, margin: 0, scalable: true })}</div><p class="cichy maly">Kontrolowany może zeskanować kod i sprawdzić ważność legitymacji.</p></div>` }; };
+  return { tytul: 'Moja legitymacja', html: `<div class="stos duzy"><section class="leg"><div class="naglowek"><img src="ikona.png?v=2" alt=""><div><h2>Służba Celno-Skarbowa</h2><small>Legitymacja służbowa, serwer fabularny RP</small></div></div><div class="gora">${j.foto ? `<img class="foto" src="${esc(j.foto)}" alt="Zdjęcie postaci">` : ''}<div><h2>${esc(j.imie)}</h2><p>${esc(j.stopien)}</p><small>${esc(j.wydzial)}</small></div></div><dl><dt>Numer</dt><dd>${esc(j.nr)}</dd><dt>Nick Roblox</dt><dd>${esc(j.nick)}</dd><dt>Ważna do</dt><dd>${esc(j.wazna)}</dd><dt>Wydał(a)</dt><dd>${esc(j.wydal)}</dd></dl><p class="zywy" data-zegar></p></section><div class="qr">${q.createSvgTag({ cellSize: 4, margin: 0, scalable: true })}</div><p class="cichy maly">Kontrolowany może zeskanować kod i sprawdzić ważność legitymacji.</p></div>` }; };
 
 W.weryfikacja = async (nr) => ({ tytul: 'Sprawdź legitymację', html: `<div class="stos duzy"><form id="f" class="stos"><label>Numer legitymacji<input name="nr" inputmode="numeric" maxlength="7" pattern="\\d{7}" required value="${esc(nr || '')}" placeholder="7 cyfr"></label><button class="btn glowny">Sprawdź</button></form><div id="w" aria-live="polite"></div></div>`,
   po() { const spr = async (n) => { const c = $('#w'); c.innerHTML = '<p>Sprawdzam…</p>';
