@@ -1,1 +1,12 @@
-{"stan":null,"legitymacje":{}}
+{
+ "stan": "2026-12-24T12:36:53.031Z",
+ "legitymacje": {
+  "1157856": {
+   "status": "wazna",
+   "imie": "Ignacy Kosiba",
+   "stopien": "Generał",
+   "wydzial": "Urząd Celno-Skarbowy",
+   "wazna": "24.12.2027"
+  }
+ }
+}
