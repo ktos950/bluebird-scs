@@ -1,1 +1,1 @@
-{"name":"Bluebird SCS (serwer RP)","short_name":"Bluebird SCS","lang":"pl","start_url":"./","display":"standalone","background_color":"#0d1b24","theme_color":"#0d1b24","icons":[{"src":"ikona.svg","sizes":"any","type":"image/svg+xml"}]}
+{"name":"Bluebird SCS (serwer RP)","short_name":"Bluebird SCS","lang":"pl","start_url":"./","display":"standalone","background_color":"#0d1b24","theme_color":"#0d1b24","icons":[{"src":"ikona.png","sizes":"512x512","type":"image/png"}]}

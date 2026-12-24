@@ -42,7 +42,7 @@ input::placeholder{color:#8aa5b0}
 .blad{color:var(--zle);font-weight:700}.blad:empty{display:none}
 /* logowanie */
 .start{min-height:100%;display:grid;align-content:center;gap:22px;max-width:380px;margin:auto}
-.start img{width:92px}
+.start img{width:124px;margin-left:-6px}
 .start h1{font-size:2.3rem}
 /* pulpit */
 .tozsamosc{display:flex;gap:14px;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--linia);text-decoration:none;color:inherit}
@@ -93,3 +93,4 @@ details{border-bottom:1px solid var(--linia)}summary{padding:14px 0;font-weight:
 @media(prefers-reduced-motion:reduce){.leg::after{animation:none;background:none}*{transition:none!important}}
 @media print{body{background:#fff;display:block}.pasek,#naglowek,nav,.marka,.spust,.nie-drukuj,#komunikat{display:none!important}.terminal,.ekran,main{all:unset;display:block}.paragon{clip-path:none;margin:0}}
 [data-odstep]{margin-top:16px}.nadtow{margin-bottom:10px}
+.leg .naglowek{display:flex;gap:12px;align-items:center}.leg .naglowek img{width:68px;height:68px}
